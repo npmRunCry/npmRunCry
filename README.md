@@ -1,6 +1,6 @@
 
 <h1 font-weight="bold" align="center">
-  Hey Everyone!! ✌
+  Hello Everyone!! ✌
 </h1>
 </div>
 <div align="center">
